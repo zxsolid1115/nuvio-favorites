@@ -1,0 +1,28 @@
+{
+ "id": "community.nuvio.my-favorites",
+ "version": "1.0.0",
+ "name": "مفضلتي",
+ "description": "قائمة المفضلة",
+ "resources": [
+  "catalog"
+ ],
+ "types": [
+  "movie",
+  "series"
+ ],
+ "idPrefixes": [
+  "tt"
+ ],
+ "catalogs": [
+  {
+   "type": "movie",
+   "id": "favorites",
+   "name": "أفلامي المفضلة"
+  },
+  {
+   "type": "series",
+   "id": "favorites",
+   "name": "مسلسلاتي المفضلة"
+  }
+ ]
+}

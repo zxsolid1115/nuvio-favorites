@@ -1,0 +1,76 @@
+{
+ "metas": [
+  {
+   "id": "tt0121220",
+   "type": "series",
+   "name": "Dragon Ball Z",
+   "poster": "https://images.metahub.space/poster/medium/tt0121220/img",
+   "posterShape": "poster",
+   "background": "https://images.metahub.space/background/medium/tt0121220/img",
+   "releaseInfo": "1989"
+  },
+  {
+   "id": "tt0369179",
+   "type": "series",
+   "name": "Two and a Half Men",
+   "poster": "https://images.metahub.space/poster/medium/tt0369179/img",
+   "posterShape": "poster",
+   "background": "https://images.metahub.space/background/medium/tt0369179/img",
+   "releaseInfo": "2003"
+  },
+  {
+   "id": "tt10919420",
+   "type": "series",
+   "name": "Squid Game",
+   "poster": "https://images.metahub.space/poster/medium/tt10919420/img",
+   "posterShape": "poster",
+   "background": "https://images.metahub.space/background/medium/tt10919420/img",
+   "releaseInfo": "2021"
+  },
+  {
+   "id": "tt3230854",
+   "type": "series",
+   "name": "The Expanse",
+   "poster": "https://images.metahub.space/poster/medium/tt3230854/img",
+   "posterShape": "poster",
+   "background": "https://images.metahub.space/background/medium/tt3230854/img",
+   "releaseInfo": "2015"
+  },
+  {
+   "id": "tt0086661",
+   "type": "series",
+   "name": "Sherlock Holmes",
+   "poster": "https://images.metahub.space/poster/medium/tt0086661/img",
+   "posterShape": "poster",
+   "background": "https://images.metahub.space/background/medium/tt0086661/img",
+   "releaseInfo": "1984"
+  },
+  {
+   "id": "tt0060028",
+   "type": "series",
+   "name": "Star Trek",
+   "poster": "https://images.metahub.space/poster/medium/tt0060028/img",
+   "posterShape": "poster",
+   "background": "https://images.metahub.space/background/medium/tt0060028/img",
+   "releaseInfo": "1966"
+  },
+  {
+   "id": "tt1394286",
+   "type": "series",
+   "name": "Chrome Shelled Regios",
+   "poster": "https://images.metahub.space/poster/medium/tt1394286/img",
+   "posterShape": "poster",
+   "background": "https://images.metahub.space/background/medium/tt1394286/img",
+   "releaseInfo": "2009"
+  },
+  {
+   "id": "tt0096684",
+   "type": "series",
+   "name": "Quantum Leap",
+   "poster": "https://images.metahub.space/poster/medium/tt0096684/img",
+   "posterShape": "poster",
+   "background": "https://images.metahub.space/background/medium/tt0096684/img",
+   "releaseInfo": "1989"
+  }
+ ]
+}
