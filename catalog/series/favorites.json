@@ -1,6 +1,15 @@
 {
  "metas": [
   {
+   "id": "tt0098904",
+   "type": "series",
+   "name": "Seinfeld",
+   "poster": "https://images.metahub.space/poster/medium/tt0098904/img",
+   "posterShape": "poster",
+   "background": "https://images.metahub.space/background/medium/tt0098904/img",
+   "releaseInfo": "1989"
+  },
+  {
    "id": "tt0121220",
    "type": "series",
    "name": "Dragon Ball Z",
