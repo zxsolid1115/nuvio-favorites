@@ -1,6 +1,15 @@
 {
  "metas": [
   {
+   "id": "tt33043892",
+   "type": "series",
+   "name": "Dexter: Resurrection",
+   "poster": "https://images.metahub.space/poster/medium/tt33043892/img",
+   "posterShape": "poster",
+   "background": "https://images.metahub.space/background/medium/tt33043892/img",
+   "releaseInfo": "2025"
+  },
+  {
    "id": "tt0098904",
    "type": "series",
    "name": "Seinfeld",
