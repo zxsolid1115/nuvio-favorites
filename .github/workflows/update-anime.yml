@@ -1,0 +1,27 @@
+name: Update anime lists
+on:
+  schedule:
+    - cron: '23 3 2 * *'   # the 2nd of every month
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['tools/update_anime.py', '.github/workflows/update-anime.yml']
+permissions:
+  contents: write
+concurrency: update-anime
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 tools/update_anime.py
+      - name: Save changes
+        run: |
+          git add anime tools/blocked.json
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Monthly anime list update $(date -u +%Y-%m-%d)"
+          git pull --rebase
+          git push
