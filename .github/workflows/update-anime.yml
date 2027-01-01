@@ -14,11 +14,12 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
       - run: python3 tools/update_anime.py
       - name: Save changes
         run: |
-          git add anime tools/blocked.json
+          date -u +"%Y-%m-%d %H:%M UTC" > tools/last_update.txt
+          git add anime tools
           git diff --cached --quiet && exit 0
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
