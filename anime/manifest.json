@@ -1,6 +1,6 @@
 {
  "id": "community.nuvio.anime-lists",
- "version": "1.0.0",
+ "version": "1.1.0",
  "name": "أنمي",
  "description": "أنمي وأفلام أنمي مرتبة بالعقود والسنين والتصنيفات، بدون إتشي أو حريم أو هنتاي أو ياوي أو يوري.",
  "resources": [
@@ -16,191 +16,369 @@
  "catalogs": [
   {
    "type": "series",
-   "id": "anime-decades",
-   "name": "أنمي حسب العقد",
-   "showInHome": false,
-   "genres": [
-    "2020 - Now",
-    "2010 - 2019",
-    "2000 - 2009",
-    "1990 - 1999",
-    "1980 - 1989",
-    "1970 - 1979",
-    "Before 1970"
-   ],
-   "extra": [
-    {
-     "name": "genre",
-     "isRequired": true,
-     "options": [
-      "2020 - Now",
-      "2010 - 2019",
-      "2000 - 2009",
-      "1990 - 1999",
-      "1980 - 1989",
-      "1970 - 1979",
-      "Before 1970"
-     ]
-    }
-   ],
-   "extraRequired": [
-    "genre"
-   ],
-   "extraSupported": [
-    "genre"
-   ]
+   "id": "anime-2020-now",
+   "name": "2020 - Now Anime",
+   "showInHome": false
   },
   {
    "type": "movie",
-   "id": "anime-decades",
-   "name": "أفلام أنمي حسب العقد",
-   "showInHome": false,
-   "genres": [
-    "2020 - Now",
-    "2010 - 2019",
-    "2000 - 2009",
-    "1990 - 1999",
-    "1980 - 1989",
-    "1970 - 1979",
-    "Before 1970"
-   ],
-   "extra": [
-    {
-     "name": "genre",
-     "isRequired": true,
-     "options": [
-      "2020 - Now",
-      "2010 - 2019",
-      "2000 - 2009",
-      "1990 - 1999",
-      "1980 - 1989",
-      "1970 - 1979",
-      "Before 1970"
-     ]
-    }
-   ],
-   "extraRequired": [
-    "genre"
-   ],
-   "extraSupported": [
-    "genre"
-   ]
+   "id": "anime-2020-now",
+   "name": "2020 - Now Anime Movies",
+   "showInHome": false
   },
   {
    "type": "series",
-   "id": "anime-genres",
-   "name": "أنمي حسب التصنيف",
-   "showInHome": false,
-   "genres": [
-    "Shounen",
-    "Action",
-    "Isekai",
-    "Adventure",
-    "Fantasy",
-    "Comedy",
-    "Romance",
-    "Drama",
-    "Slice of Life",
-    "School",
-    "Sci-Fi",
-    "Mystery",
-    "Thriller",
-    "Psychological",
-    "Horror",
-    "Supernatural",
-    "Seinen",
-    "Shoujo",
-    "Josei",
-    "Sports",
-    "Mecha",
-    "Martial Arts",
-    "Samurai",
-    "Super Power",
-    "Historical",
-    "Military",
-    "Space",
-    "Detective",
-    "Vampire",
-    "Survival",
-    "Time Travel",
-    "Reincarnation",
-    "Mythology",
-    "Organized Crime",
-    "Delinquents",
-    "High Stakes Game",
-    "Video Game",
-    "Gourmet",
-    "Music",
-    "Magical Girls",
-    "Relaxing",
-    "Parody",
-    "Workplace",
-    "Medical",
-    "Gore",
-    "Kids",
-    "Award Winning"
-   ],
-   "extra": [
-    {
-     "name": "genre",
-     "isRequired": true,
-     "options": [
-      "Shounen",
-      "Action",
-      "Isekai",
-      "Adventure",
-      "Fantasy",
-      "Comedy",
-      "Romance",
-      "Drama",
-      "Slice of Life",
-      "School",
-      "Sci-Fi",
-      "Mystery",
-      "Thriller",
-      "Psychological",
-      "Horror",
-      "Supernatural",
-      "Seinen",
-      "Shoujo",
-      "Josei",
-      "Sports",
-      "Mecha",
-      "Martial Arts",
-      "Samurai",
-      "Super Power",
-      "Historical",
-      "Military",
-      "Space",
-      "Detective",
-      "Vampire",
-      "Survival",
-      "Time Travel",
-      "Reincarnation",
-      "Mythology",
-      "Organized Crime",
-      "Delinquents",
-      "High Stakes Game",
-      "Video Game",
-      "Gourmet",
-      "Music",
-      "Magical Girls",
-      "Relaxing",
-      "Parody",
-      "Workplace",
-      "Medical",
-      "Gore",
-      "Kids",
-      "Award Winning"
-     ]
-    }
-   ],
-   "extraRequired": [
-    "genre"
-   ],
-   "extraSupported": [
-    "genre"
-   ]
+   "id": "anime-2010-2019",
+   "name": "2010 - 2019 Anime",
+   "showInHome": false
+  },
+  {
+   "type": "movie",
+   "id": "anime-2010-2019",
+   "name": "2010 - 2019 Anime Movies",
+   "showInHome": false
+  },
+  {
+   "type": "series",
+   "id": "anime-2000-2009",
+   "name": "2000 - 2009 Anime",
+   "showInHome": false
+  },
+  {
+   "type": "movie",
+   "id": "anime-2000-2009",
+   "name": "2000 - 2009 Anime Movies",
+   "showInHome": false
+  },
+  {
+   "type": "series",
+   "id": "anime-1990-1999",
+   "name": "1990 - 1999 Anime",
+   "showInHome": false
+  },
+  {
+   "type": "movie",
+   "id": "anime-1990-1999",
+   "name": "1990 - 1999 Anime Movies",
+   "showInHome": false
+  },
+  {
+   "type": "series",
+   "id": "anime-1980-1989",
+   "name": "1980 - 1989 Anime",
+   "showInHome": false
+  },
+  {
+   "type": "movie",
+   "id": "anime-1980-1989",
+   "name": "1980 - 1989 Anime Movies",
+   "showInHome": false
+  },
+  {
+   "type": "series",
+   "id": "anime-1970-1979",
+   "name": "1970 - 1979 Anime",
+   "showInHome": false
+  },
+  {
+   "type": "movie",
+   "id": "anime-1970-1979",
+   "name": "1970 - 1979 Anime Movies",
+   "showInHome": false
+  },
+  {
+   "type": "series",
+   "id": "anime-before-1970",
+   "name": "Before 1970 Anime",
+   "showInHome": false
+  },
+  {
+   "type": "movie",
+   "id": "anime-before-1970",
+   "name": "Before 1970 Anime Movies",
+   "showInHome": false
+  },
+  {
+   "type": "series",
+   "id": "anime-shounen",
+   "name": "Shounen Anime",
+   "showInHome": false
+  },
+  {
+   "type": "series",
+   "id": "anime-action",
+   "name": "Action Anime",
+   "showInHome": false
+  },
+  {
+   "type": "series",
+   "id": "anime-isekai",
+   "name": "Isekai Anime",
+   "showInHome": false
+  },
+  {
+   "type": "series",
+   "id": "anime-adventure",
+   "name": "Adventure Anime",
+   "showInHome": false
+  },
+  {
+   "type": "series",
+   "id": "anime-fantasy",
+   "name": "Fantasy Anime",
+   "showInHome": false
+  },
+  {
+   "type": "series",
+   "id": "anime-comedy",
+   "name": "Comedy Anime",
+   "showInHome": false
+  },
+  {
+   "type": "series",
+   "id": "anime-romance",
+   "name": "Romance Anime",
+   "showInHome": false
+  },
+  {
+   "type": "series",
+   "id": "anime-drama",
+   "name": "Drama Anime",
+   "showInHome": false
+  },
+  {
+   "type": "series",
+   "id": "anime-slice-of-life",
+   "name": "Slice of Life Anime",
+   "showInHome": false
+  },
+  {
+   "type": "series",
+   "id": "anime-school",
+   "name": "School Anime",
+   "showInHome": false
+  },
+  {
+   "type": "series",
+   "id": "anime-sci-fi",
+   "name": "Sci-Fi Anime",
+   "showInHome": false
+  },
+  {
+   "type": "series",
+   "id": "anime-mystery",
+   "name": "Mystery Anime",
+   "showInHome": false
+  },
+  {
+   "type": "series",
+   "id": "anime-thriller",
+   "name": "Thriller Anime",
+   "showInHome": false
+  },
+  {
+   "type": "series",
+   "id": "anime-psychological",
+   "name": "Psychological Anime",
+   "showInHome": false
+  },
+  {
+   "type": "series",
+   "id": "anime-horror",
+   "name": "Horror Anime",
+   "showInHome": false
+  },
+  {
+   "type": "series",
+   "id": "anime-supernatural",
+   "name": "Supernatural Anime",
+   "showInHome": false
+  },
+  {
+   "type": "series",
+   "id": "anime-seinen",
+   "name": "Seinen Anime",
+   "showInHome": false
+  },
+  {
+   "type": "series",
+   "id": "anime-shoujo",
+   "name": "Shoujo Anime",
+   "showInHome": false
+  },
+  {
+   "type": "series",
+   "id": "anime-josei",
+   "name": "Josei Anime",
+   "showInHome": false
+  },
+  {
+   "type": "series",
+   "id": "anime-sports",
+   "name": "Sports Anime",
+   "showInHome": false
+  },
+  {
+   "type": "series",
+   "id": "anime-mecha",
+   "name": "Mecha Anime",
+   "showInHome": false
+  },
+  {
+   "type": "series",
+   "id": "anime-martial-arts",
+   "name": "Martial Arts Anime",
+   "showInHome": false
+  },
+  {
+   "type": "series",
+   "id": "anime-samurai",
+   "name": "Samurai Anime",
+   "showInHome": false
+  },
+  {
+   "type": "series",
+   "id": "anime-super-power",
+   "name": "Super Power Anime",
+   "showInHome": false
+  },
+  {
+   "type": "series",
+   "id": "anime-historical",
+   "name": "Historical Anime",
+   "showInHome": false
+  },
+  {
+   "type": "series",
+   "id": "anime-military",
+   "name": "Military Anime",
+   "showInHome": false
+  },
+  {
+   "type": "series",
+   "id": "anime-space",
+   "name": "Space Anime",
+   "showInHome": false
+  },
+  {
+   "type": "series",
+   "id": "anime-detective",
+   "name": "Detective Anime",
+   "showInHome": false
+  },
+  {
+   "type": "series",
+   "id": "anime-vampire",
+   "name": "Vampire Anime",
+   "showInHome": false
+  },
+  {
+   "type": "series",
+   "id": "anime-survival",
+   "name": "Survival Anime",
+   "showInHome": false
+  },
+  {
+   "type": "series",
+   "id": "anime-time-travel",
+   "name": "Time Travel Anime",
+   "showInHome": false
+  },
+  {
+   "type": "series",
+   "id": "anime-reincarnation",
+   "name": "Reincarnation Anime",
+   "showInHome": false
+  },
+  {
+   "type": "series",
+   "id": "anime-mythology",
+   "name": "Mythology Anime",
+   "showInHome": false
+  },
+  {
+   "type": "series",
+   "id": "anime-organized-crime",
+   "name": "Organized Crime Anime",
+   "showInHome": false
+  },
+  {
+   "type": "series",
+   "id": "anime-delinquents",
+   "name": "Delinquents Anime",
+   "showInHome": false
+  },
+  {
+   "type": "series",
+   "id": "anime-high-stakes-game",
+   "name": "High Stakes Game Anime",
+   "showInHome": false
+  },
+  {
+   "type": "series",
+   "id": "anime-video-game",
+   "name": "Video Game Anime",
+   "showInHome": false
+  },
+  {
+   "type": "series",
+   "id": "anime-gourmet",
+   "name": "Gourmet Anime",
+   "showInHome": false
+  },
+  {
+   "type": "series",
+   "id": "anime-music",
+   "name": "Music Anime",
+   "showInHome": false
+  },
+  {
+   "type": "series",
+   "id": "anime-magical-girls",
+   "name": "Magical Girls Anime",
+   "showInHome": false
+  },
+  {
+   "type": "series",
+   "id": "anime-relaxing",
+   "name": "Relaxing Anime",
+   "showInHome": false
+  },
+  {
+   "type": "series",
+   "id": "anime-parody",
+   "name": "Parody Anime",
+   "showInHome": false
+  },
+  {
+   "type": "series",
+   "id": "anime-workplace",
+   "name": "Workplace Anime",
+   "showInHome": false
+  },
+  {
+   "type": "series",
+   "id": "anime-medical",
+   "name": "Medical Anime",
+   "showInHome": false
+  },
+  {
+   "type": "series",
+   "id": "anime-gore",
+   "name": "Gore Anime",
+   "showInHome": false
+  },
+  {
+   "type": "series",
+   "id": "anime-kids",
+   "name": "Kids Anime",
+   "showInHome": false
+  },
+  {
+   "type": "series",
+   "id": "anime-award-winning",
+   "name": "Award Winning Anime",
+   "showInHome": false
   },
   {
    "type": "movie",
